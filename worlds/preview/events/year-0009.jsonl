@@ -46,3 +46,19 @@
 {"type":"weather","kind":"longRain","text":"Prolonged rain began (11 days).","id":"E322","step":2863,"when":"Year 9, Fruitfall day 8"}
 {"type":"maturity","at":227,"refs":["T23"],"text":"Lantern Pear T23, born after the founding, is now old enough and large enough to flower.","id":"E323","step":2864,"when":"Year 9, Fruitfall day 9"}
 {"type":"established","at":79,"refs":["T869","T15"],"text":"Lantern Pear T869 established at (15,2); mother T15.","id":"E324","step":2870,"when":"Year 9, Fruitfall day 15"}
+{"type":"established","at":111,"refs":["T765","T15"],"text":"Lantern Pear T765 established at (15,3); mother T15.","id":"E325","step":2876,"when":"Year 9, Fruitfall day 21"}
+{"type":"established","at":148,"refs":["T893","T17"],"text":"Lantern Pear T893 established at (20,4); mother T17.","id":"E326","step":2876,"when":"Year 9, Fruitfall day 21"}
+{"type":"established","at":111,"refs":["T899","T15"],"text":"Lantern Pear T899 established at (15,3); mother T15.","id":"E327","step":2878,"when":"Year 9, Fruitfall day 23"}
+{"type":"maturity","at":516,"refs":["T58"],"text":"Lantern Pear T58, born after the founding, is now old enough and large enough to flower.","id":"E328","step":2881,"when":"Year 9, Fruitfall day 26"}
+{"type":"established","at":194,"refs":["T849","T18"],"text":"Lantern Pear T849 established at (2,6); mother T18.","id":"E329","step":2891,"when":"Year 9, Fruitfall day 36"}
+{"type":"established","at":129,"refs":["T628","T18"],"text":"Lantern Pear T628 established at (1,4); mother T18.","id":"E330","step":2893,"when":"Year 9, Fruitfall day 38"}
+{"type":"established","at":110,"refs":["T856","T15"],"text":"Lantern Pear T856 established at (14,3); mother T15.","id":"E331","step":2896,"when":"Year 9, Fruitfall day 41"}
+{"type":"established","at":198,"refs":["T1043","T21"],"text":"Lantern Pear T1043 established at (6,6); mother T21.","id":"E332","step":2905,"when":"Year 9, Fruitfall day 50"}
+{"type":"established","at":579,"refs":["T923","T20"],"text":"Lantern Pear T923 established at (3,18); mother T20.","id":"E333","step":2906,"when":"Year 9, Fruitfall day 51"}
+{"type":"maturity","at":200,"refs":["T59"],"text":"Lantern Pear T59, born after the founding, is now old enough and large enough to flower.","id":"E334","step":2908,"when":"Year 9, Fruitfall day 53"}
+{"type":"weather","kind":"windstorm","text":"Windstorm began (2 days).","id":"E335","step":2912,"when":"Year 9, Fruitfall day 57"}
+{"type":"established","at":546,"refs":["T921","T20"],"text":"Lantern Pear T921 established at (2,17); mother T20.","id":"E336","step":2913,"when":"Year 9, Fruitfall day 58"}
+{"type":"weather","kind":"longRain","text":"Prolonged rain began (8 days).","id":"E337","step":2915,"when":"Year 9, Fruitfall day 60"}
+{"type":"established","at":547,"refs":["T949","T20"],"text":"Lantern Pear T949 established at (3,17); mother T20.","id":"E338","step":2915,"when":"Year 9, Fruitfall day 60"}
+{"type":"established","at":79,"refs":["T797","T15"],"text":"Lantern Pear T797 established at (15,2); mother T15.","id":"E339","step":2917,"when":"Year 9, Fruitfall day 62"}
+{"type":"established","at":230,"refs":["T1012","T21"],"text":"Lantern Pear T1012 established at (6,7); mother T21.","id":"E340","step":2918,"when":"Year 9, Fruitfall day 63"}
