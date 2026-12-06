@@ -4,10 +4,10 @@
   "kind": "test",
   "engineVersion": "0.1.1",
   "foundedAt": "2026-09-29T19:00:00Z",
-  "step": 3207,
-  "orchardTime": "Year 10, Fruitfall day 16",
-  "stateCoversUpTo": "2026-12-05T14:30:00.000Z",
-  "savedAt": "2026-12-05T14:43:06.304Z",
-  "snapshotId": "preview@3207-113a8c3b3dafe9eb",
+  "step": 3255,
+  "orchardTime": "Year 10, Fruitfall day 64",
+  "stateCoversUpTo": "2026-12-06T14:30:00.000Z",
+  "savedAt": "2026-12-06T14:42:10.977Z",
+  "snapshotId": "preview@3255-b84851c7e8349e87",
   "savedBy": "scheduled GitHub job"
 }

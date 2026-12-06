@@ -43,3 +43,22 @@
 {"type":"established","at":102,"refs":["T920","T16"],"text":"Lantern Pear T920 established at (6,3); mother T16.","id":"E391","step":3203,"when":"Year 10, Fruitfall day 12"}
 {"type":"established","at":78,"refs":["T1094","T15"],"text":"Lantern Pear T1094 established at (14,2); mother T15.","id":"E392","step":3204,"when":"Year 10, Fruitfall day 13"}
 {"type":"established","at":165,"refs":["T952","T21"],"text":"Lantern Pear T952 established at (5,5); mother T21.","id":"E393","step":3206,"when":"Year 10, Fruitfall day 15"}
+{"type":"established","at":173,"refs":["T1073","T14"],"text":"Lantern Pear T1073 established at (13,5); mother Old Lantern.","id":"E394","step":3209,"when":"Year 10, Fruitfall day 18"}
+{"type":"established","at":228,"refs":["T1023","T21"],"text":"Lantern Pear T1023 established at (4,7); mother T21.","id":"E395","step":3210,"when":"Year 10, Fruitfall day 19"}
+{"type":"established","at":167,"refs":["T872","T16"],"text":"Lantern Pear T872 established at (7,5); mother T16.","id":"E396","step":3211,"when":"Year 10, Fruitfall day 20"}
+{"type":"established","at":257,"refs":["T1018","T19"],"text":"Lantern Pear T1018 established at (1,8); mother T19.","id":"E397","step":3212,"when":"Year 10, Fruitfall day 21"}
+{"type":"established","at":80,"refs":["T1057","T15"],"text":"Lantern Pear T1057 established at (16,2); mother T15.","id":"E398","step":3216,"when":"Year 10, Fruitfall day 25"}
+{"type":"established","at":291,"refs":["T933","T19"],"text":"Lantern Pear T933 established at (3,9); mother T19.","id":"E399","step":3217,"when":"Year 10, Fruitfall day 26"}
+{"type":"established","at":290,"refs":["T972","T19"],"text":"Lantern Pear T972 established at (2,9); mother T19.","id":"E400","step":3223,"when":"Year 10, Fruitfall day 32"}
+{"type":"established","at":111,"refs":["T961","T15"],"text":"Lantern Pear T961 established at (15,3); mother T15.","id":"E401","step":3225,"when":"Year 10, Fruitfall day 34"}
+{"type":"established","at":80,"refs":["T1132","T15"],"text":"Lantern Pear T1132 established at (16,2); mother T15.","id":"E402","step":3228,"when":"Year 10, Fruitfall day 37"}
+{"type":"established","at":116,"refs":["T1138","T17"],"text":"Lantern Pear T1138 established at (20,3); mother T17.","id":"E403","step":3237,"when":"Year 10, Fruitfall day 46"}
+{"type":"established","at":46,"refs":["T1087","T15"],"text":"Lantern Pear T1087 established at (14,1); mother T15.","id":"E404","step":3238,"when":"Year 10, Fruitfall day 47"}
+{"type":"established","at":167,"refs":["T999","T16"],"text":"Lantern Pear T999 established at (7,5); mother T16.","id":"E405","step":3239,"when":"Year 10, Fruitfall day 48"}
+{"type":"established","at":167,"refs":["T989","T16"],"text":"Lantern Pear T989 established at (7,5); mother T16.","id":"E406","step":3240,"when":"Year 10, Fruitfall day 49"}
+{"type":"established","at":548,"refs":["T820","T20"],"text":"Lantern Pear T820 established at (4,17); mother T20.","id":"E407","step":3242,"when":"Year 10, Fruitfall day 51"}
+{"type":"established","at":104,"refs":["T804","T16"],"text":"Lantern Pear T804 established at (8,3); mother T16.","id":"E408","step":3243,"when":"Year 10, Fruitfall day 52"}
+{"type":"established","at":612,"refs":["T1066","T20"],"text":"Lantern Pear T1066 established at (4,19); mother T20.","id":"E409","step":3244,"when":"Year 10, Fruitfall day 53"}
+{"type":"established","at":140,"refs":["T1200","T14"],"text":"Lantern Pear T1200 established at (12,4); mother Old Lantern.","id":"E410","step":3246,"when":"Year 10, Fruitfall day 55"}
+{"type":"established","at":579,"refs":["T1034","T20"],"text":"Lantern Pear T1034 established at (3,18); mother T20.","id":"E411","step":3249,"when":"Year 10, Fruitfall day 58"}
+{"type":"established","at":612,"refs":["T946","T20"],"text":"Lantern Pear T946 established at (4,19); mother T20.","id":"E412","step":3250,"when":"Year 10, Fruitfall day 59"}
