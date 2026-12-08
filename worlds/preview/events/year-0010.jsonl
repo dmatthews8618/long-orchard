@@ -69,3 +69,5 @@
 {"type":"established","at":47,"refs":["T959","T15"],"text":"Lantern Pear T959 established at (15,1); mother T15.","id":"E417","step":3263,"when":"Year 10, Fruitfall day 72"}
 {"type":"established","at":198,"refs":["T1222","T21"],"text":"Lantern Pear T1222 established at (6,6); mother T21.","id":"E418","step":3271,"when":"Year 10, Fruitfall day 80"}
 {"type":"weather","kind":"longRain","text":"Prolonged rain began (12 days).","id":"E419","step":3284,"when":"Year 10, Still day 9"}
+{"type":"weather","kind":"longRain","text":"Prolonged rain began (6 days).","id":"E420","step":3313,"when":"Year 10, Still day 38"}
+{"type":"weather","kind":"windstorm","text":"Windstorm began (1 day).","id":"E421","step":3350,"when":"Year 10, Still day 75"}
