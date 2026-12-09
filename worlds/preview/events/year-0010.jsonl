@@ -71,3 +71,4 @@
 {"type":"weather","kind":"longRain","text":"Prolonged rain began (12 days).","id":"E419","step":3284,"when":"Year 10, Still day 9"}
 {"type":"weather","kind":"longRain","text":"Prolonged rain began (6 days).","id":"E420","step":3313,"when":"Year 10, Still day 38"}
 {"type":"weather","kind":"windstorm","text":"Windstorm began (1 day).","id":"E421","step":3350,"when":"Year 10, Still day 75"}
+{"type":"recovered","text":"Mossback Snail has recovered: this year's peak 1246 is back near the 1388 before its low.","id":"E422","step":3359,"when":"Year 10, Still day 84"}
