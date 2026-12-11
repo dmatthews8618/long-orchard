@@ -33,3 +33,4 @@
 {"type":"dormancy","at":109,"refs":["S13211","T14"],"text":"Lantern Pear seeds from Old Lantern began germinating at (13,3) after 2 winters underground (cohort S13211).","id":"E455","step":3446,"when":"Year 11, Blossom day 3"}
 {"type":"dormancy","at":336,"refs":["S9818","T3"],"text":"Bellfruit seeds from T3 began germinating at (16,10) after 4 winters underground (cohort S9818).","id":"E456","step":3447,"when":"Year 11, Blossom day 4"}
 {"type":"dormancy","at":398,"refs":["S3330","T5"],"text":"Bellfruit seeds from T5 began germinating at (14,12) after 8 winters underground (cohort S3330).","id":"E457","step":3459,"when":"Year 11, Blossom day 16"}
+{"type":"established","at":147,"refs":["T1309","T17"],"text":"Lantern Pear T1309 established at (19,4); mother T17.","id":"E458","step":3508,"when":"Year 11, Blossom day 65"}
