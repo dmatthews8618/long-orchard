@@ -41,3 +41,14 @@
 {"type":"dormancy","at":547,"refs":["S14963","T20"],"text":"Lantern Pear seeds from T20 began germinating at (3,17) after 2 winters underground (cohort S14963).","id":"E527","step":3790,"when":"Year 12, Blossom day 11"}
 {"type":"dormancy","at":289,"refs":["S14879","T19"],"text":"Lantern Pear seeds from T19 began germinating at (1,9) after 2 winters underground (cohort S14879).","id":"E528","step":3793,"when":"Year 12, Blossom day 14"}
 {"type":"dormancy","at":273,"refs":["S4301","T2"],"text":"Bellfruit seeds from T2 began germinating at (17,8) after 8 winters underground (cohort S4301).","id":"E529","step":3794,"when":"Year 12, Blossom day 15"}
+{"type":"established","at":109,"refs":["T1362","T14"],"text":"Lantern Pear T1362 established at (13,3); mother Old Lantern.","id":"E530","step":3835,"when":"Year 12, Blossom day 56"}
+{"type":"established","at":114,"refs":["T1376","T17"],"text":"Lantern Pear T1376 established at (18,3); mother T17.","id":"E531","step":3839,"when":"Year 12, Blossom day 60"}
+{"type":"established","at":165,"refs":["T1413","T21"],"text":"Lantern Pear T1413 established at (5,5); mother T21.","id":"E532","step":3840,"when":"Year 12, Blossom day 61"}
+{"type":"established","at":78,"refs":["T1394","T15"],"text":"Lantern Pear T1394 established at (14,2); mother T15.","id":"E533","step":3842,"when":"Year 12, Blossom day 63"}
+{"type":"established","at":147,"refs":["T1433","T17"],"text":"Lantern Pear T1433 established at (19,4); mother T17.","id":"E534","step":3842,"when":"Year 12, Blossom day 63"}
+{"type":"established","at":257,"refs":["T1454","T19"],"text":"Lantern Pear T1454 established at (1,8); mother T19.","id":"E535","step":3845,"when":"Year 12, Blossom day 66"}
+{"type":"weather","kind":"longRain","text":"Prolonged rain began (11 days).","id":"E536","step":3847,"when":"Year 12, Blossom day 68"}
+{"type":"established","at":114,"refs":["T1392","T17"],"text":"Lantern Pear T1392 established at (18,3); mother T17.","id":"E537","step":3853,"when":"Year 12, Blossom day 74"}
+{"type":"established","at":107,"refs":["T1380","T14"],"text":"Lantern Pear T1380 established at (11,3); mother Old Lantern.","id":"E538","step":3855,"when":"Year 12, Blossom day 76"}
+{"type":"established","at":129,"refs":["T1170","T18"],"text":"Lantern Pear T1170 established at (1,4); mother T18.","id":"E539","step":3868,"when":"Year 12, Fruitfall day 5"}
+{"type":"established","at":136,"refs":["T1407","T16"],"text":"Lantern Pear T1407 established at (8,4); mother T16.","id":"E540","step":3871,"when":"Year 12, Fruitfall day 8"}
