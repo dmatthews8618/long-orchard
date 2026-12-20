@@ -52,3 +52,19 @@
 {"type":"established","at":107,"refs":["T1380","T14"],"text":"Lantern Pear T1380 established at (11,3); mother Old Lantern.","id":"E538","step":3855,"when":"Year 12, Blossom day 76"}
 {"type":"established","at":129,"refs":["T1170","T18"],"text":"Lantern Pear T1170 established at (1,4); mother T18.","id":"E539","step":3868,"when":"Year 12, Fruitfall day 5"}
 {"type":"established","at":136,"refs":["T1407","T16"],"text":"Lantern Pear T1407 established at (8,4); mother T16.","id":"E540","step":3871,"when":"Year 12, Fruitfall day 8"}
+{"type":"weather","kind":"drySpell","text":"Dry spell began (14 days).","id":"E541","step":3875,"when":"Year 12, Fruitfall day 12"}
+{"type":"established","at":167,"refs":["T1372","T16"],"text":"Lantern Pear T1372 established at (7,5); mother T16.","id":"E542","step":3880,"when":"Year 12, Fruitfall day 17"}
+{"type":"death","at":135,"refs":["T16"],"text":"Lantern Pear T16 died standing (decline).","id":"E543","step":3884,"when":"Year 12, Fruitfall day 21"}
+{"type":"established","at":116,"refs":["T1462","T17"],"text":"Lantern Pear T1462 established at (20,3); mother T17.","id":"E544","step":3884,"when":"Year 12, Fruitfall day 21"}
+{"type":"established","at":227,"refs":["T1733","T23"],"text":"Lantern Pear T1733 established at (3,7); mother T23.","id":"E545","step":3895,"when":"Year 12, Fruitfall day 32"}
+{"type":"established","at":258,"refs":["T1425","T19"],"text":"Lantern Pear T1425 established at (2,8); mother T19.","id":"E546","step":3898,"when":"Year 12, Fruitfall day 35"}
+{"type":"established","at":111,"refs":["T1472","T15"],"text":"Lantern Pear T1472 established at (15,3); mother T15.","id":"E547","step":3903,"when":"Year 12, Fruitfall day 40"}
+{"type":"weather","kind":"windstorm","text":"Windstorm began (1 day).","id":"E548","step":3905,"when":"Year 12, Fruitfall day 42"}
+{"type":"fall","at":521,"cells":[521,553,585],"refs":["T10"],"text":"Bellfruit T10 was brought down in wind (98/100); 162 kg of wood now lies across 3 patches from (9,16).","id":"E549","step":3905,"when":"Year 12, Fruitfall day 42"}
+{"type":"established","at":78,"refs":["T1458","T15"],"text":"Lantern Pear T1458 established at (14,2); mother T15.","id":"E550","step":3905,"when":"Year 12, Fruitfall day 42"}
+{"type":"established","at":257,"refs":["T1581","T19"],"text":"Lantern Pear T1581 established at (1,8); mother T19.","id":"E551","step":3907,"when":"Year 12, Fruitfall day 44"}
+{"type":"established","at":164,"refs":["T1432","T21"],"text":"Lantern Pear T1432 established at (4,5); mother T21.","id":"E552","step":3909,"when":"Year 12, Fruitfall day 46"}
+{"type":"established","at":199,"refs":["T1621","T12"],"text":"Bellfruit T1621 established at (7,6); mother T12.","id":"E553","step":3911,"when":"Year 12, Fruitfall day 48"}
+{"type":"established","at":171,"refs":["T1690","T14"],"text":"Lantern Pear T1690 established at (11,5); mother Old Lantern.","id":"E554","step":3911,"when":"Year 12, Fruitfall day 48"}
+{"type":"established","at":107,"refs":["T1406","T14"],"text":"Lantern Pear T1406 established at (11,3); mother Old Lantern.","id":"E555","step":3913,"when":"Year 12, Fruitfall day 50"}
+{"type":"weather","kind":"windstorm","text":"Windstorm began (2 days).","id":"E556","step":3918,"when":"Year 12, Fruitfall day 55"}
