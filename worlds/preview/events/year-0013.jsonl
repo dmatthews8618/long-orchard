@@ -34,3 +34,8 @@
 {"type":"dormancy","at":398,"refs":["S3330","T5"],"text":"Bellfruit seeds from T5 began germinating at (14,12) after 10 winters underground (cohort S3330).","id":"E598","step":4108,"when":"Year 13, Thaw day 77"}
 {"type":"death","at":272,"refs":["T2"],"text":"Bellfruit T2 died standing (exhausted reserves).","id":"E599","step":4108,"when":"Year 13, Thaw day 77"}
 {"type":"dormancy","at":258,"refs":["S14775","T19"],"text":"Lantern Pear seeds from T19 began germinating at (2,8) after 3 winters underground (cohort S14775).","id":"E600","step":4114,"when":"Year 13, Thaw day 83"}
+{"type":"dormancy","at":107,"refs":["S16860","T14"],"text":"Lantern Pear seeds from Old Lantern began germinating at (11,3) after 2 winters underground (cohort S16860).","id":"E601","step":4117,"when":"Year 13, Blossom day 2"}
+{"type":"dormancy","at":366,"refs":["S4184","T5"],"text":"Bellfruit seeds from T5 began germinating at (14,11) after 9 winters underground (cohort S4184).","id":"E602","step":4131,"when":"Year 13, Blossom day 16"}
+{"type":"weather","kind":"lateFrost","text":"Late frost began (1 day).","id":"E603","step":4149,"when":"Year 13, Blossom day 34"}
+{"type":"damage","kind":"lateFrost","text":"The late frost ended: 1 open flowers killed by frost; 3 seedlings killed by frost.","id":"E604","step":4149,"when":"Year 13, Blossom day 34"}
+{"type":"established","at":71,"refs":["T1619","T16"],"text":"Lantern Pear T1619 established at (7,2); mother T16.","id":"E605","step":4162,"when":"Year 13, Blossom day 47"}
