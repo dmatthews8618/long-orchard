@@ -39,3 +39,23 @@
 {"type":"weather","kind":"lateFrost","text":"Late frost began (1 day).","id":"E603","step":4149,"when":"Year 13, Blossom day 34"}
 {"type":"damage","kind":"lateFrost","text":"The late frost ended: 1 open flowers killed by frost; 3 seedlings killed by frost.","id":"E604","step":4149,"when":"Year 13, Blossom day 34"}
 {"type":"established","at":71,"refs":["T1619","T16"],"text":"Lantern Pear T1619 established at (7,2); mother T16.","id":"E605","step":4162,"when":"Year 13, Blossom day 47"}
+{"type":"established","at":137,"refs":["T1553","T16"],"text":"Lantern Pear T1553 established at (9,4); mother T16.","id":"E606","step":4164,"when":"Year 13, Blossom day 49"}
+{"type":"established","at":135,"refs":["T1574","T16"],"text":"Lantern Pear T1574 established at (7,4); mother T16.","id":"E607","step":4168,"when":"Year 13, Blossom day 53"}
+{"type":"weather","kind":"longRain","text":"Prolonged rain began (8 days).","id":"E608","step":4169,"when":"Year 13, Blossom day 54"}
+{"type":"established","at":71,"refs":["T1561","T16"],"text":"Lantern Pear T1561 established at (7,2); mother T16.","id":"E609","step":4170,"when":"Year 13, Blossom day 55"}
+{"type":"established","at":103,"refs":["T1627","T16"],"text":"Lantern Pear T1627 established at (7,3); mother T16.","id":"E610","step":4172,"when":"Year 13, Blossom day 57"}
+{"type":"established","at":141,"refs":["T1612","T14"],"text":"Lantern Pear T1612 established at (13,4); mother Old Lantern.","id":"E611","step":4177,"when":"Year 13, Blossom day 62"}
+{"type":"established","at":103,"refs":["T1606","T16"],"text":"Lantern Pear T1606 established at (7,3); mother T16.","id":"E612","step":4179,"when":"Year 13, Blossom day 64"}
+{"type":"established","at":104,"refs":["T1709","T16"],"text":"Lantern Pear T1709 established at (8,3); mother T16.","id":"E613","step":4180,"when":"Year 13, Blossom day 65"}
+{"type":"established","at":171,"refs":["T1583","T14"],"text":"Lantern Pear T1583 established at (11,5); mother Old Lantern.","id":"E614","step":4183,"when":"Year 13, Blossom day 68"}
+{"type":"established","at":137,"refs":["T1724","T16"],"text":"Lantern Pear T1724 established at (9,4); mother T16.","id":"E615","step":4183,"when":"Year 13, Blossom day 68"}
+{"type":"established","at":197,"refs":["T1585","T21"],"text":"Lantern Pear T1585 established at (5,6); mother T21.","id":"E616","step":4185,"when":"Year 13, Blossom day 70"}
+{"type":"established","at":103,"refs":["T1706","T16"],"text":"Lantern Pear T1706 established at (7,3); mother T16.","id":"E617","step":4185,"when":"Year 13, Blossom day 70"}
+{"type":"established","at":139,"refs":["T1749","T14"],"text":"Lantern Pear T1749 established at (11,4); mother Old Lantern.","id":"E618","step":4185,"when":"Year 13, Blossom day 70"}
+{"type":"established","at":104,"refs":["T1539","T16"],"text":"Lantern Pear T1539 established at (8,3); mother T16.","id":"E619","step":4186,"when":"Year 13, Blossom day 71"}
+{"type":"established","at":164,"refs":["T1655","T21"],"text":"Lantern Pear T1655 established at (4,5); mother T21.","id":"E620","step":4187,"when":"Year 13, Blossom day 72"}
+{"type":"established","at":165,"refs":["T1570","T21"],"text":"Lantern Pear T1570 established at (5,5); mother T21.","id":"E621","step":4191,"when":"Year 13, Blossom day 76"}
+{"type":"established","at":167,"refs":["T1907","T16"],"text":"Lantern Pear T1907 established at (7,5); mother T16.","id":"E622","step":4201,"when":"Year 13, Fruitfall day 2"}
+{"type":"established","at":193,"refs":["T1360","T18"],"text":"Lantern Pear T1360 established at (1,6); mother T18.","id":"E623","step":4202,"when":"Year 13, Fruitfall day 3"}
+{"type":"established","at":108,"refs":["T1510","T14"],"text":"Lantern Pear T1510 established at (12,3); mother Old Lantern.","id":"E624","step":4208,"when":"Year 13, Fruitfall day 9"}
+{"type":"established","at":167,"refs":["T1989","T16"],"text":"Lantern Pear T1989 established at (7,5); mother T16.","id":"E625","step":4208,"when":"Year 13, Fruitfall day 9"}
