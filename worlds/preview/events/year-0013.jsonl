@@ -59,3 +59,23 @@
 {"type":"established","at":193,"refs":["T1360","T18"],"text":"Lantern Pear T1360 established at (1,6); mother T18.","id":"E623","step":4202,"when":"Year 13, Fruitfall day 3"}
 {"type":"established","at":108,"refs":["T1510","T14"],"text":"Lantern Pear T1510 established at (12,3); mother Old Lantern.","id":"E624","step":4208,"when":"Year 13, Fruitfall day 9"}
 {"type":"established","at":167,"refs":["T1989","T16"],"text":"Lantern Pear T1989 established at (7,5); mother T16.","id":"E625","step":4208,"when":"Year 13, Fruitfall day 9"}
+{"type":"established","at":112,"refs":["T1348","T15"],"text":"Lantern Pear T1348 established at (16,3); mother T15.","id":"E626","step":4209,"when":"Year 13, Fruitfall day 10"}
+{"type":"established","at":76,"refs":["T1729","T14"],"text":"Lantern Pear T1729 established at (12,2); mother Old Lantern.","id":"E627","step":4209,"when":"Year 13, Fruitfall day 10"}
+{"type":"established","at":137,"refs":["T1836","T16"],"text":"Lantern Pear T1836 established at (9,4); mother T16.","id":"E628","step":4209,"when":"Year 13, Fruitfall day 10"}
+{"type":"established","at":103,"refs":["T1947","T16"],"text":"Lantern Pear T1947 established at (7,3); mother T16.","id":"E629","step":4210,"when":"Year 13, Fruitfall day 11"}
+{"type":"established","at":134,"refs":["T1845","T16"],"text":"Lantern Pear T1845 established at (6,4); mother T16.","id":"E630","step":4213,"when":"Year 13, Fruitfall day 14"}
+{"type":"established","at":135,"refs":["T1809","T16"],"text":"Lantern Pear T1809 established at (7,4); mother T16.","id":"E631","step":4214,"when":"Year 13, Fruitfall day 15"}
+{"type":"established","at":164,"refs":["T1707","T21"],"text":"Lantern Pear T1707 established at (4,5); mother T21.","id":"E632","step":4218,"when":"Year 13, Fruitfall day 19"}
+{"type":"established","at":136,"refs":["T1887","T16"],"text":"Lantern Pear T1887 established at (8,4); mother T16.","id":"E633","step":4219,"when":"Year 13, Fruitfall day 20"}
+{"type":"established","at":46,"refs":["T1334","T15"],"text":"Lantern Pear T1334 established at (14,1); mother T15.","id":"E634","step":4220,"when":"Year 13, Fruitfall day 21"}
+{"type":"established","at":134,"refs":["T1957","T16"],"text":"Lantern Pear T1957 established at (6,4); mother T16.","id":"E635","step":4222,"when":"Year 13, Fruitfall day 23"}
+{"type":"established","at":79,"refs":["T1634","T15"],"text":"Lantern Pear T1634 established at (15,2); mother T15.","id":"E636","step":4226,"when":"Year 13, Fruitfall day 27"}
+{"type":"established","at":579,"refs":["T1521","T20"],"text":"Lantern Pear T1521 established at (3,18); mother T20.","id":"E637","step":4227,"when":"Year 13, Fruitfall day 28"}
+{"type":"established","at":104,"refs":["T1857","T16"],"text":"Lantern Pear T1857 established at (8,3); mother T16.","id":"E638","step":4228,"when":"Year 13, Fruitfall day 29"}
+{"type":"established","at":134,"refs":["T1824","T16"],"text":"Lantern Pear T1824 established at (6,4); mother T16.","id":"E639","step":4230,"when":"Year 13, Fruitfall day 31"}
+{"type":"established","at":46,"refs":["T1567","T15"],"text":"Lantern Pear T1567 established at (14,1); mother T15.","id":"E640","step":4231,"when":"Year 13, Fruitfall day 32"}
+{"type":"established","at":104,"refs":["T1878","T16"],"text":"Lantern Pear T1878 established at (8,3); mother T16.","id":"E641","step":4231,"when":"Year 13, Fruitfall day 32"}
+{"type":"established","at":104,"refs":["T1867","T16"],"text":"Lantern Pear T1867 established at (8,3); mother T16.","id":"E642","step":4239,"when":"Year 13, Fruitfall day 40"}
+{"type":"established","at":227,"refs":["T1874","T23"],"text":"Lantern Pear T1874 established at (3,7); mother T23.","id":"E643","step":4242,"when":"Year 13, Fruitfall day 43"}
+{"type":"established","at":80,"refs":["T1666","T15"],"text":"Lantern Pear T1666 established at (16,2); mother T15.","id":"E644","step":4250,"when":"Year 13, Fruitfall day 51"}
+{"type":"established","at":227,"refs":["T1950","T23"],"text":"Lantern Pear T1950 established at (3,7); mother T23.","id":"E645","step":4257,"when":"Year 13, Fruitfall day 58"}
