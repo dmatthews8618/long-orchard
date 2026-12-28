@@ -79,3 +79,6 @@
 {"type":"established","at":227,"refs":["T1874","T23"],"text":"Lantern Pear T1874 established at (3,7); mother T23.","id":"E643","step":4242,"when":"Year 13, Fruitfall day 43"}
 {"type":"established","at":80,"refs":["T1666","T15"],"text":"Lantern Pear T1666 established at (16,2); mother T15.","id":"E644","step":4250,"when":"Year 13, Fruitfall day 51"}
 {"type":"established","at":227,"refs":["T1950","T23"],"text":"Lantern Pear T1950 established at (3,7); mother T23.","id":"E645","step":4257,"when":"Year 13, Fruitfall day 58"}
+{"type":"established","at":76,"refs":["T1759","T14"],"text":"Lantern Pear T1759 established at (12,2); mother Old Lantern.","id":"E646","step":4269,"when":"Year 13, Fruitfall day 70"}
+{"type":"established","at":140,"refs":["T1955","T14"],"text":"Lantern Pear T1955 established at (12,4); mother Old Lantern.","id":"E647","step":4275,"when":"Year 13, Fruitfall day 76"}
+{"type":"cohort","at":333,"refs":["S1"],"text":"Founding seed cohort S1 (Bellfruit, (13,10)) has no viable seeds left.","id":"E648","step":4307,"when":"Year 13, Still day 24"}
