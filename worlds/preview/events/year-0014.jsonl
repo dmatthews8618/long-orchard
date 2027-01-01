@@ -34,3 +34,12 @@
 {"type":"dormancy","at":199,"refs":["S17163","T16"],"text":"Lantern Pear seeds from T16, which is no longer living, began germinating at (7,6) after 3 winters underground (cohort S17163).","id":"E682","step":4447,"when":"Year 14, Thaw day 80"}
 {"type":"death","at":79,"refs":["T15"],"text":"Lantern Pear T15 died standing (decline).","id":"E683","step":4449,"when":"Year 14, Thaw day 82"}
 {"type":"dormancy","at":131,"refs":["S18693","T18"],"text":"Lantern Pear seeds from T18 began germinating at (3,4) after 2 winters underground (cohort S18693).","id":"E684","step":4450,"when":"Year 14, Thaw day 83"}
+{"type":"dormancy","at":111,"refs":["S18762","T15"],"text":"Lantern Pear seeds from T15, which is no longer living, began germinating at (15,3) after 2 winters underground (cohort S18762).","id":"E685","step":4454,"when":"Year 14, Blossom day 3"}
+{"type":"dormancy","at":104,"refs":["S19176","T16"],"text":"Lantern Pear seeds from T16, which is no longer living, began germinating at (8,3) after 2 winters underground (cohort S19176).","id":"E686","step":4454,"when":"Year 14, Blossom day 3"}
+{"type":"dormancy","at":337,"refs":["S2898","T2"],"text":"Bellfruit seeds from T2, which is no longer living, began germinating at (17,10) after 11 winters underground (cohort S2898).","id":"E687","step":4456,"when":"Year 14, Blossom day 5"}
+{"type":"weather","kind":"lateFrost","text":"Late frost began (1 day).","id":"E688","step":4464,"when":"Year 14, Blossom day 13"}
+{"type":"damage","kind":"lateFrost","text":"The late frost ended: 146 open flowers killed by frost; 10 seedlings killed by frost.","id":"E689","step":4464,"when":"Year 14, Blossom day 13"}
+{"type":"weather","kind":"warmSpell","text":"Warm spell began (7 days).","id":"E690","step":4491,"when":"Year 14, Blossom day 40"}
+{"type":"maturity","at":390,"refs":["T33"],"text":"Bellfruit T33, born after the founding, is now old enough and large enough to flower.","id":"E691","step":4494,"when":"Year 14, Blossom day 43"}
+{"type":"established","at":167,"refs":["T2082","T16"],"text":"Lantern Pear T2082 established at (7,5); mother T16.","id":"E692","step":4498,"when":"Year 14, Blossom day 47"}
+{"type":"established","at":137,"refs":["T2166","T16"],"text":"Lantern Pear T2166 established at (9,4); mother T16.","id":"E693","step":4500,"when":"Year 14, Blossom day 49"}
